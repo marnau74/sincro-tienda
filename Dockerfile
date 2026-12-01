@@ -1,7 +1,7 @@
 # Imagen del sincronizador. Se construye desde la raíz del repositorio:  docker build -t sincro-tienda .
 
 # --- Compilación -------------------------------------------------------------------------------
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS compilar
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS compilar
 WORKDIR /origen
 
 # Primero solo lo que decide las dependencias: la restauración de paquetes (lo más lento) se
